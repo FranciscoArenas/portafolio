@@ -4,15 +4,15 @@
     "tecnologias": [
       {
         "nombre": "Windows",
-        "icono": "https://img.icons8.com/color/48/windows-10.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/windows.png"
       },
       {
         "nombre": "Linux",
-        "icono": "https://img.icons8.com/color/48/linux.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/linux.png"
       },
       {
         "nombre": "MacOS",
-        "icono": "https://img.icons8.com/color/48/mac-logo.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/macos.png"
       }
     ]
   },
@@ -21,23 +21,23 @@
     "tecnologias": [
       {
         "nombre": "PHP",
-        "icono": "https://img.icons8.com/color/48/php.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/php.png"
       },
       {
         "nombre": "C#",
-        "icono": "https://img.icons8.com/color/48/c-sharp-logo.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/csharp.png"
       },
       {
         "nombre": "TypeScript",
-        "icono": "https://img.icons8.com/color/48/typescript.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/typescript.png"
       },
       {
         "nombre": "JavaScript",
-        "icono": "https://img.icons8.com/color/48/javascript.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/javascript.png"
       },
       {
         "nombre": "SQL",
-        "icono": "https://img.icons8.com/color/48/sql.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/sql.png"
       }
     ]
   },
@@ -46,31 +46,31 @@
     "tecnologias": [
       {
         "nombre": "Symfony",
-        "icono": "https://img.icons8.com/color/48/symfony.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/symfony.png"
       },
       {
         "nombre": "Laravel",
-        "icono": "https://img.icons8.com/?size=100&id=UG5EO81XNkPs&format=png&color=000000"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/laravel.png"
       },
       {
         "nombre": "React",
-        "icono": "https://img.icons8.com/color/48/react-native.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/react.png"
       },
       {
         "nombre": "Vue",
-        "icono": "https://img.icons8.com/color/48/vue-js.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/vue.png"
       },
       {
         "nombre": "Nuxt",
-        "icono": "https://img.icons8.com/color/48/nuxt-jc.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/nuxt.png"
       },
       {
         "nombre": "jQuery",
-        "icono": "https://img.icons8.com/color/48/jquery.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/jquery.svg"
       },
       {
         "nombre": "GSAP",
-        "icono": "https://greensock.com/gsap-avatar.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/gsap.svg"
       }
     ]
   },
@@ -79,27 +79,27 @@
     "tecnologias": [
       {
         "nombre": "Bootstrap",
-        "icono": "https://img.icons8.com/color/48/bootstrap.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/bootstrap.png"
       },
       {
         "nombre": "Material Design",
-        "icono": "https://img.icons8.com/color/48/material-ui.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/material-design.png"
       },
       {
         "nombre": "Tailwind CSS",
-        "icono": "https://img.icons8.com/color/48/tailwindcss.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/tailwind-css.png"
       },
       {
         "nombre": "Ant Design",
-        "icono": "https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/ant-design.svg"
       },
       {
         "nombre": "Chakra UI",
-        "icono": "https://img.icons8.com/color/48/chakra-ui.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/chakra-ui.png"
       },
       {
         "nombre": "Element Plus",
-        "icono": "https://avatars.githubusercontent.com/u/33920669?s=200&v=4"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/element-plus.png"
       }
     ]
   },
@@ -108,7 +108,7 @@
     "tecnologias": [
       {
         "nombre": "Node.js",
-        "icono": "https://img.icons8.com/color/48/nodejs.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/node-js.png"
       }
     ]
   },
@@ -117,19 +117,19 @@
     "tecnologias": [
       {
         "nombre": "WordPress",
-        "icono": "https://img.icons8.com/color/48/wordpress.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/wordpress.png"
       },
       {
         "nombre": "Shopify",
-        "icono": "https://img.icons8.com/color/48/shopify.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/shopify.png"
       },
       {
         "nombre": "Prestashop",
-        "icono": "https://seeklogo.com/images/P/prestashop-logo-E97F09416E-seeklogo.com.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/prestashop.svg"
       },
       {
         "nombre": "VTEX",
-        "icono": "https://www.google.com/s2/favicons?domain=https://brand.vtex.com&sz=128"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/vtex.png"
       }
     ]
   },
@@ -138,7 +138,7 @@
     "tecnologias": [
       {
         "nombre": "MySQL",
-        "icono": "https://img.icons8.com/color/48/mysql-logo.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/mysql.png"
       }
     ]
   },
@@ -147,11 +147,11 @@
     "tecnologias": [
       {
         "nombre": "Git",
-        "icono": "https://img.icons8.com/color/48/git.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/git.png"
       },
       {
         "nombre": "Metodologías Ágiles",
-        "icono": "https://img.icons8.com/color/48/flow-chart.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/metodolog-as-giles.png"
       }
     ]
   },
@@ -160,7 +160,7 @@
     "tecnologias": [
       {
         "nombre": "SOLID",
-        "icono": "https://img.icons8.com/fluency/48/checked-checkbox.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/solid.png"
       }
     ]
   },
@@ -169,19 +169,19 @@
     "tecnologias": [
       {
         "nombre": "JSON",
-        "icono": "https://img.icons8.com/color/48/json.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/json.png"
       },
       {
         "nombre": "XML",
-        "icono": "https://img.icons8.com/color/48/xml.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/xml.png"
       },
       {
         "nombre": "YAML",
-        "icono": "https://raw.githubusercontent.com/file-icons/icons/master/svg/YAML.svg"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/yaml.svg"
       },
       {
         "nombre": "CSV",
-        "icono": "https://img.icons8.com/color/48/csv.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/csv.png"
       }
     ]
   },
@@ -190,15 +190,15 @@
     "tecnologias": [
       {
         "nombre": "HTML",
-        "icono": "https://img.icons8.com/color/48/html-5.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/html.png"
       },
       {
         "nombre": "CSS",
-        "icono": "https://img.icons8.com/color/48/css3.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/css.png"
       },
       {
         "nombre": "Sass",
-        "icono": "https://img.icons8.com/color/48/sass.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/sass.png"
       }
     ]
   },
@@ -207,27 +207,27 @@
     "tecnologias": [
       {
         "nombre": "Docker",
-        "icono": "https://img.icons8.com/color/48/docker.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/docker.png"
       },
       {
         "nombre": "Postman",
-        "icono": "https://img.icons8.com/dusk/64/postman-api.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/postman.png"
       },
       {
         "nombre": "Visual Studio Code",
-        "icono": "https://img.icons8.com/color/48/visual-studio-code-2019.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/visual-studio-code.png"
       },
       {
         "nombre": "Jira",
-        "icono": "https://img.icons8.com/color/48/jira.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/jira.png"
       },
       {
         "nombre": "Trello",
-        "icono": "https://img.icons8.com/color/48/trello.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/trello.png"
       },
       {
         "nombre": "Figma",
-        "icono": "https://img.icons8.com/color/48/figma--v1.png"
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/figma.png"
       }
     ]
   },
@@ -236,11 +236,11 @@
   "tecnologias": [
     {
       "nombre": "REST",
-      "icono": "https://img.icons8.com/color/48/api-settings.png"
+      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/rest.png"
     },
     {
       "nombre": "SOAP",
-      "icono": "https://img.icons8.com/color/48/soap.png"
+      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/soap.png"
     }
   ]
 },
@@ -249,23 +249,23 @@
   "tecnologias": [
     {
       "nombre": "AWS",
-      "icono": "https://img.icons8.com/color/48/amazon-web-services.png"
+      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/aws.png"
     },
     {
       "nombre": "Azure",
-      "icono": "https://img.icons8.com/color/48/azure-1.png"
+      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/azure.png"
     },
     {
       "nombre": "Google Cloud",
-      "icono": "https://img.icons8.com/color/48/google-cloud.png"
+      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/google-cloud.png"
     },
     {
       "nombre": "Heroku",
-      "icono": "https://img.icons8.com/color/48/heroku.png"
+      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/heroku.png"
     },
     {
       "nombre": "Netlify",
-      "icono": "https://www.netlify.com/v3/img/components/logomark.png"
+      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/netlify.svg"
     }
   ]
 }

@@ -64,7 +64,7 @@ body {
 
 .header {
   height: 100vh;
-  background: url('https://mir-s3-cdn-cf.behance.net/project_modules/1400/36b1b779064987.5cb76cb3c3180.jpg')
+  background: url('https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/backgrounds/hero-bg.jpg')
     no-repeat center center/cover;
   display: flex;
   justify-content: center;

@@ -11,8 +11,9 @@
     <div class="container relative mx-auto px-6 md:flex md:items-center md:justify-between">
       <div class="flex justify-center md:w-1/3 mb-8 md:mb-0 transform lg:translate-x-48">
         <img
-          src="https://media.licdn.com/dms/image/v2/C4D03AQHMdCXfNU2XQw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1639174423412?e=1738800000&v=beta&t=vYSSN8skFi8j1tUjv4QQDyPCsJzp9tn1NRa6PsmPZM4"
+          :src="profileImage"
           alt="Profile"
+          @error="onImageError"
           class="rounded-full border-8 border-gray-100 shadow-lg"
         />
       </div>
@@ -48,8 +49,23 @@
 </template>
 
 <script>
+const DEFAULT_PROFILE_IMAGE =
+  'https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/profile.jpg'
+const FALLBACK_IMAGE = '/profile.jpg'
+
 export default {
   name: 'PortfolioHomeView',
+  data() {
+    return {
+      // Imagen alojada en AWS S3 (configurable vía .env)
+      profileImage: import.meta.env.VITE_PROFILE_IMAGE_URL || DEFAULT_PROFILE_IMAGE,
+    }
+  },
+  methods: {
+    onImageError() {
+      if (this.profileImage !== FALLBACK_IMAGE) this.profileImage = FALLBACK_IMAGE
+    },
+  },
 }
 </script>
 
