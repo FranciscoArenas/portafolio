@@ -50,9 +50,9 @@
   {
     "id": 7,
     "empresa": "Zerviz Group",
-    "cargo": "Full Stack Developer",
+    "cargo": "IA Engineer",
     "fecha": "Septiembre 2025 - Presente",
     "ubicacion": "Presencial - Santiago, Chile",
-    "descripcion": "Desarrollo de aplicaciones web con Vue 3, Nuxt3, TypeScript, Node.js, AWS, Docker, GitHub Actions."
+    "descripcion": "Automatización de flujos en AWS utilizando Python, TypeScript, Docker y CI/CD."
   }
 ]

@@ -1,6 +1,5 @@
 <template>
   <div id="app">
-    <PortfolioHeader />
     <main>
       <PortfolioHomeView />
       <PortfolioAbout />
@@ -13,7 +12,6 @@
 </template>
 
 <script>
-import PortfolioHeader from './components/Header.vue'
 import PortfolioHomeView from './views/HomeView.vue'
 import PortfolioAbout from './components/About.vue'
 import PortfolioExperience from './components/Experience.vue'
@@ -24,7 +22,6 @@ import PortfolioFooter from './components/Footer.vue'
 export default {
   name: 'App',
   components: {
-    PortfolioHeader,
     PortfolioHomeView,
     PortfolioAbout,
     PortfolioExperience,
@@ -32,37 +29,31 @@ export default {
     PortfolioSkills,
     PortfolioFooter,
   },
-  methods: {
-    adjustMainMargin() {
-      const header = document.querySelector('header')
-      const main = document.querySelector('main')
-
-      if (header && main) {
-        const headerHeight = header.offsetHeight
-        main.style.marginTop = `${headerHeight}px`
-      }
-    },
-  },
   mounted() {
     localStorage.theme = 'light'
-
-    this.adjustMainMargin()
-
-    window.addEventListener('resize', this.adjustMainMargin)
-  },
-  beforeUnmount() {
-    window.removeEventListener('resize', this.adjustMainMargin)
   },
 }
 </script>
 
 <style>
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
   margin: 0;
   padding: 0;
-  background-color: #0f0f0f;
-  color: #fff;
+  background-color: #f5f2eb;
+  color: #0f172a;
   scroll-behavior: smooth;
+}
+
+.font-serif-editorial {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-editorial {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
 }
 </style>

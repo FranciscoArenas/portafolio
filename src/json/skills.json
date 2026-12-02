@@ -1,31 +1,14 @@
 [
   {
-    "categoria": "Sistemas Operativos",
+    "categoria": "Lenguajes & Runtime",
     "tecnologias": [
       {
-        "nombre": "Windows",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/windows.png"
+        "nombre": "Python",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/python.svg"
       },
       {
-        "nombre": "Linux",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/linux.png"
-      },
-      {
-        "nombre": "MacOS",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/macos.png"
-      }
-    ]
-  },
-  {
-    "categoria": "Lenguajes de Programación",
-    "tecnologias": [
-      {
-        "nombre": "PHP",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/php.png"
-      },
-      {
-        "nombre": "C#",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/csharp.png"
+        "nombre": "Rust",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/rust.svg"
       },
       {
         "nombre": "TypeScript",
@@ -36,26 +19,26 @@
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/javascript.png"
       },
       {
+        "nombre": "PHP",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/php.png"
+      },
+      {
+        "nombre": "C#",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/csharp.png"
+      },
+      {
+        "nombre": "Node.js",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/node-js.png"
+      },
+      {
         "nombre": "SQL",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/sql.png"
       }
     ]
   },
   {
-    "categoria": "Frameworks y Librerías",
+    "categoria": "Frameworks & Web",
     "tecnologias": [
-      {
-        "nombre": "Symfony",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/symfony.png"
-      },
-      {
-        "nombre": "Laravel",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/laravel.png"
-      },
-      {
-        "nombre": "React",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/react.png"
-      },
       {
         "nombre": "Vue",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/vue.png"
@@ -65,18 +48,46 @@
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/nuxt.png"
       },
       {
-        "nombre": "jQuery",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/jquery.svg"
+        "nombre": "React",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/react.png"
+      },
+      {
+        "nombre": "Laravel",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/laravel.png"
+      },
+      {
+        "nombre": "Symfony",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/symfony.png"
+      },
+      {
+        "nombre": "HTML",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/html.png"
+      },
+      {
+        "nombre": "CSS",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/css.png"
+      },
+      {
+        "nombre": "Sass",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/sass.png"
       },
       {
         "nombre": "GSAP",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/gsap.svg"
+      },
+      {
+        "nombre": "jQuery",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/jquery.svg"
       }
     ]
   },
   {
-    "categoria": "UI Frameworks",
+    "categoria": "UI Frameworks & Diseño",
     "tecnologias": [
+      {
+        "nombre": "Tailwind CSS",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/tailwind-css.png"
+      },
       {
         "nombre": "Bootstrap",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/bootstrap.png"
@@ -84,10 +95,6 @@
       {
         "nombre": "Material Design",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/material-design.png"
-      },
-      {
-        "nombre": "Tailwind CSS",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/tailwind-css.png"
       },
       {
         "nombre": "Ant Design",
@@ -100,24 +107,60 @@
       {
         "nombre": "Element Plus",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/element-plus.png"
+      },
+      {
+        "nombre": "Figma",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/figma.png"
       }
     ]
   },
   {
-    "categoria": "Entornos de Ejecución",
+    "categoria": "Cloud, DevOps & Datos",
     "tecnologias": [
       {
-        "nombre": "Node.js",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/node-js.png"
+        "nombre": "AWS",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/aws.png"
+      },
+      {
+        "nombre": "Docker",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/docker.png"
+      },
+      {
+        "nombre": "Google Cloud",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/google-cloud.png"
+      },
+      {
+        "nombre": "Azure",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/azure.png"
+      },
+      {
+        "nombre": "Netlify",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/netlify.svg"
+      },
+      {
+        "nombre": "Heroku",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/heroku.png"
+      },
+      {
+        "nombre": "MySQL",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/mysql.png"
+      },
+      {
+        "nombre": "Linux",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/linux.png"
+      },
+      {
+        "nombre": "Git",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/git.png"
       }
     ]
   },
   {
-    "categoria": "Plataformas y CMS",
+    "categoria": "E-Commerce, APIs & Formatos",
     "tecnologias": [
       {
-        "nombre": "WordPress",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/wordpress.png"
+        "nombre": "VTEX",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/vtex.png"
       },
       {
         "nombre": "Shopify",
@@ -128,45 +171,17 @@
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/prestashop.svg"
       },
       {
-        "nombre": "VTEX",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/vtex.png"
-      }
-    ]
-  },
-  {
-    "categoria": "Bases de Datos",
-    "tecnologias": [
-      {
-        "nombre": "MySQL",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/mysql.png"
-      }
-    ]
-  },
-  {
-    "categoria": "Metodologías y Control de Versiones",
-    "tecnologias": [
-      {
-        "nombre": "Git",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/git.png"
+        "nombre": "WordPress",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/wordpress.png"
       },
       {
-        "nombre": "Metodologías Ágiles",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/metodolog-as-giles.png"
-      }
-    ]
-  },
-  {
-    "categoria": "Principios y Patrones de Diseño",
-    "tecnologias": [
+        "nombre": "REST",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/rest.png"
+      },
       {
-        "nombre": "SOLID",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/solid.png"
-      }
-    ]
-  },
-  {
-    "categoria": "Formatos de Datos",
-    "tecnologias": [
+        "nombre": "SOAP",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/soap.png"
+      },
       {
         "nombre": "JSON",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/json.png"
@@ -186,36 +201,15 @@
     ]
   },
   {
-    "categoria": "Lenguajes de Marcado y Estilos",
+    "categoria": "Herramientas & Metodología",
     "tecnologias": [
       {
-        "nombre": "HTML",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/html.png"
-      },
-      {
-        "nombre": "CSS",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/css.png"
-      },
-      {
-        "nombre": "Sass",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/sass.png"
-      }
-    ]
-  },
-  {
-    "categoria": "Herramientas",
-    "tecnologias": [
-      {
-        "nombre": "Docker",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/docker.png"
+        "nombre": "Visual Studio Code",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/visual-studio-code.png"
       },
       {
         "nombre": "Postman",
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/postman.png"
-      },
-      {
-        "nombre": "Visual Studio Code",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/visual-studio-code.png"
       },
       {
         "nombre": "Jira",
@@ -226,47 +220,21 @@
         "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/trello.png"
       },
       {
-        "nombre": "Figma",
-        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/figma.png"
+        "nombre": "Metodologías Ágiles",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/metodolog-as-giles.png"
+      },
+      {
+        "nombre": "SOLID",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/solid.png"
+      },
+      {
+        "nombre": "MacOS",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/macos.png"
+      },
+      {
+        "nombre": "Windows",
+        "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/windows.png"
       }
     ]
-  },
-{
-  "categoria": "Arquitecturas y Protocolos",
-  "tecnologias": [
-    {
-      "nombre": "REST",
-      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/rest.png"
-    },
-    {
-      "nombre": "SOAP",
-      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/soap.png"
-    }
-  ]
-},
-{
-  "categoria": "Otros",
-  "tecnologias": [
-    {
-      "nombre": "AWS",
-      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/aws.png"
-    },
-    {
-      "nombre": "Azure",
-      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/azure.png"
-    },
-    {
-      "nombre": "Google Cloud",
-      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/google-cloud.png"
-    },
-    {
-      "nombre": "Heroku",
-      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/heroku.png"
-    },
-    {
-      "nombre": "Netlify",
-      "icono": "https://portafolio-bucket-010760344646-us-east-2-an.s3.us-east-2.amazonaws.com/icons/netlify.svg"
-    }
-  ]
-}
+  }
 ]
