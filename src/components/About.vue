@@ -26,46 +26,49 @@
           <div class="p-8 sm:p-12 flex flex-col justify-between">
             <div>
               <p class="font-mono-editorial text-xs tracking-[0.2em] uppercase text-[#475569] mb-4">
-                Página I · Enfoque
+                Página I · Enfoque Actual
               </p>
               <p class="font-serif-editorial text-xl sm:text-2xl font-semibold leading-snug text-[#0f172a] mb-6">
-                Ingeniero en Informática con más de 8 años construyendo plataformas web, APIs y experiencias digitales
-                de alto rendimiento.
+                IA Engineer e Ingeniero en Informática enfocado en automatización inteligente, flujos en la nube y
+                sistemas de alto rendimiento.
               </p>
               <hr class="w-14 h-[2px] bg-[#0f766e] border-0 mb-6" />
               <p class="text-[#475569] leading-relaxed">
-                Me especializo en unir arquitectura sólida de backend, interfaces modernas en Vue y React, e
-                infraestructura en la nube con AWS. Disfruto transformar problemas complejos en productos claros,
-                mantenibles y pensados para escalar.
+                Con más de 8 años de base en ingeniería de software en producción, hoy diseño flujos automatizados en
+                AWS, microservicios y herramientas con Python, Rust y TypeScript, integrando capacidades de IA y
+                prácticas sólidas de DevOps y CI/CD.
               </p>
             </div>
             <p class="font-mono-editorial text-[11px] tracking-[0.18em] uppercase text-[#475569] mt-8">
-              Santiago, Chile · Full Stack &amp; Cloud
+              Santiago, Chile · IA Engineering &amp; AWS
             </p>
           </div>
 
           <div class="p-8 sm:p-12 flex flex-col justify-between">
             <div>
               <p class="font-mono-editorial text-xs tracking-[0.2em] uppercase text-[#475569] mb-6">
-                Página II · Pilares de Trabajo
+                Página II · Pilares de Ingeniería
               </p>
               <div class="space-y-6">
                 <div class="border-l-2 border-[#0f766e] pl-4">
-                  <h3 class="font-semibold text-base text-[#0f172a]">Desarrollo Full Stack</h3>
+                  <h3 class="font-semibold text-base text-[#0f172a]">IA Engineering &amp; Automatización</h3>
                   <p class="text-sm text-[#475569] mt-1">
-                    Frontend reactivo con Vue, React, Nuxt y Tailwind; backend en PHP/Symfony, Node.js, C# y Python.
+                    Orquestación de flujos inteligentes, integración de modelos y automatización de procesos en AWS
+                    con Python y TypeScript.
                   </p>
                 </div>
                 <div class="border-l-2 border-[#b45309] pl-4">
-                  <h3 class="font-semibold text-base text-[#0f172a]">E-Commerce &amp; Medios Digitales</h3>
+                  <h3 class="font-semibold text-base text-[#0f172a]">Cloud AWS, Docker &amp; CI/CD</h3>
                   <p class="text-sm text-[#475569] mt-1">
-                    Implementación e integración de plataformas de suscripciones, VTEX, Shopify, PrestaShop y WordPress.
+                    Arquitecturas escalables, contenedores, pipelines automatizados y seguridad respaldada por
+                    certificaciones oficiales AWS.
                   </p>
                 </div>
                 <div class="border-l-2 border-[#0f172a]/25 pl-4">
-                  <h3 class="font-semibold text-base text-[#0f172a]">Cloud &amp; Datos en AWS</h3>
+                  <h3 class="font-semibold text-base text-[#0f172a]">Sistemas, APIs &amp; Microservicios</h3>
                   <p class="text-sm text-[#475569] mt-1">
-                    Despliegue en S3, automatización, pipelines de datos y buenas prácticas de seguridad y observabilidad.
+                    Servicios backend robustos con Python, Rust, TypeScript/Node.js y bases de datos relacionales para
+                    operaciones críticas.
                   </p>
                 </div>
               </div>

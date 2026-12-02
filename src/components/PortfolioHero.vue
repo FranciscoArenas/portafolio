@@ -60,7 +60,7 @@
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-3 px-3 py-1.5 rounded-sm bg-[#ebe6dc] border border-[#0f172a]/10">
             <span class="font-mono-editorial text-[11px] uppercase tracking-[0.2em] text-[#0f766e] font-medium">
-              Monografía Técnica · Ed. 2026
+              IA Engineering · Cloud AWS · Ed. 2026
             </span>
           </div>
 
@@ -70,12 +70,12 @@
           </h1>
 
           <p class="font-mono-editorial text-xs sm:text-sm uppercase tracking-[0.16em] text-[#b45309] font-medium">
-            Ingeniero en Informática · Full Stack &amp; Cloud AWS
+            IA Engineer · Automatización Cloud &amp; Sistemas
           </p>
 
           <p class="text-base sm:text-lg text-[#475569] leading-relaxed max-w-xl font-normal">
-            Más de 8 años diseñando software que perdura: aplicaciones web en Vue y React, plataformas e-commerce,
-            servicios backend e infraestructura cloud en AWS.
+            Diseño flujos inteligentes, microservicios y arquitecturas en la nube con Python, Rust, TypeScript y AWS.
+            Respaldado por certificaciones oficiales AWS AI Practitioner &amp; Cloud Practitioner.
           </p>
 
           <div class="flex flex-wrap items-center gap-4 pt-2">
@@ -201,21 +201,21 @@ const activeTab = ref('perfil')
 const dossierTabs = [
   {
     id: 'perfil',
-    label: 'Perfil',
-    eyebrow: 'Nota biográfica',
-    text: 'Más de 8 años creando soluciones web, plataformas de medios y comercio electrónico en Chile.',
-  },
-  {
-    id: 'stack',
-    label: 'Stack',
-    eyebrow: 'Especialidad técnica',
-    text: 'Vue, React, TypeScript, PHP/Symfony, Node.js, SQL y automatización de procesos.',
+    label: 'IA',
+    eyebrow: 'IA & Automatización',
+    text: 'Orquestación de flujos inteligentes en AWS con Python, TypeScript, Docker y CI/CD en Zerviz Group.',
   },
   {
     id: 'cloud',
     label: 'AWS',
-    eyebrow: 'Infraestructura',
-    text: 'Despliegue de activos en S3, arquitecturas escalables y buenas prácticas de seguridad.',
+    eyebrow: 'Certificaciones 2026',
+    text: 'AWS Certified AI Practitioner & Cloud Practitioner. Infraestructura, S3 y despliegue automatizado.',
+  },
+  {
+    id: 'stack',
+    label: 'Core',
+    eyebrow: 'Sistemas & Datos',
+    text: 'Microservicios y herramientas de alto rendimiento con Python, Rust, TypeScript, SQL y contenedores.',
   },
 ]
 
